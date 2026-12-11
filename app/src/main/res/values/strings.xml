@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">VertiGuide</string>
+
+    <!-- Navigation -->
+    <string name="nav_guide">Guide</string>
+    <string name="nav_maneuvers">Maneuvers</string>
+    <string name="nav_progress">Progress</string>
+
+    <!-- Home / Setup -->
+    <string name="home_subtitle">Low-glare inner-ear repositioning</string>
+    <string name="disclaimer_title">Clinical Guidance Notice</string>
+    <string name="disclaimer_body">Intended to support clinician-recommended BPPV maneuvers. Stop immediately if you feel neck pain, numbness, vision loss, or severe discomfort.</string>
+    <string name="select_ear_label">Affected Ear</string>
+    <string name="ear_left">Left Ear</string>
+    <string name="ear_right">Right Ear</string>
+    <string name="select_mount_label">Phone Strap Position</string>
+    <string name="mount_forehead">Forehead</string>
+    <string name="mount_left_side">Left Side of Face</string>
+    <string name="mount_right_side">Right Side of Face</string>
+    <string name="mount_hint_forehead">Strap flat on forehead with screen facing outward.</string>
+    <string name="mount_hint_left">Strap flat against left temple/cheek, top pointing up.</string>
+    <string name="mount_hint_right">Strap flat against right temple/cheek, top pointing up.</string>
+    <string name="select_maneuver_label">Maneuver Protocol</string>
+    <string name="pre_vertigo_label">Current Dizziness Level</string>
+    <string name="start_session_cta">Begin Guided Session</string>
+    <string name="view_instructions_cta">Instructions &amp; 3D Preview</string>
+    <string name="sensor_ready">Gyroscope &amp; orientation sensors active</string>
+    <string name="sensor_fallback">Using accelerometer orientation fallback</string>
+    <string name="sensor_missing">Orientation sensors unavailable on this device</string>
+
+    <!-- Active Session -->
+    <string name="calibration_title">Calibrate Neutral Posture</string>
+    <string name="calibration_body">Sit upright looking straight ahead with your phone secured on your %1$s. Hold steady, then tap Calibrate.</string>
+    <string name="calibrate_now">Calibrate &amp; Start</string>
+    <string name="calibrate_countdown">Hands-Free 3s Start</string>
+    <string name="step_progress_fmt">Step %1$d of %2$d</string>
+    <string name="status_aligned">Aligned — Hold Steady</string>
+    <string name="status_adjusting">Adjust Head Position</string>
+    <string name="status_holding">Hold %1$ds</string>
+    <string name="next_step">Next Step</string>
+    <string name="previous_step">Previous</string>
+    <string name="recalibrate">Re-zero</string>
+    <string name="pause_session">Pause</string>
+    <string name="resume_session">Resume</string>
+    <string name="end_session">End</string>
+    <string name="session_complete_title">Session Complete</string>
+    <string name="session_complete_body">You completed %1$d of %2$d steps with %3$d%% average alignment.</string>
+    <string name="post_vertigo_label">Post-Session Dizziness Level</string>
+    <string name="session_notes_hint">Optional notes (e.g., mild spinning in step 2)</string>
+    <string name="save_session">Save to History</string>
+    <string name="discard_session">Discard</string>
+
+    <!-- Maneuvers Library -->
+    <string name="maneuvers_title">Repositioning Protocols</string>
+    <string name="maneuvers_subtitle">Inspect crystal movement in 3D and step-by-step form before starting.</string>
+    <string name="preview_3d_label">Interactive 3D Canal Preview</string>
+    <string name="use_protocol_cta">Select for Guided Session</string>
+
+    <!-- Progress / History -->
+    <string name="progress_title">Recovery Progress</string>
+    <string name="progress_subtitle">Private on-device session log and dizziness trend.</string>
+    <string name="stat_sessions">Sessions</string>
+    <string name="stat_accuracy">Avg Alignment</string>
+    <string name="stat_relief">Avg Relief</string>
+    <string name="trend_chart_title">Dizziness Trend (Pre vs Post)</string>
+    <string name="history_empty_title">No Sessions Recorded Yet</string>
+    <string name="history_empty_body">Complete a guided maneuver to log alignment accuracy and track symptom relief over time.</string>
+    <string name="delete_session_cd">Delete session record</string>
+</resources>

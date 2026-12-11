@@ -1,0 +1,6 @@
+{
+  "name": "VertiGuide",
+  "description": "Sensor-guided BPPV inner-ear repositioning trainer with 3D canal simulation, spoken audio cues, and private session tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
